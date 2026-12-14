@@ -8,19 +8,30 @@ import greenSuit from "./assets/green-suit.webp";
 import smile from "./assets/smile.webp";
 import nightWork from "./assets/night-work.webp";
 
-export const images = { hero, aboutSuit, workspace, greenSuit, smile, nightWork };
+export const images = {
+  hero,
+  aboutSuit,
+  workspace,
+  greenSuit,
+  smile,
+  nightWork,
+};
 
 export const profile = {
   firstName: "Mehedi Hasan",
   lastName: "Riyad",
   shortName: "Riyad",
-  roles: ["Full-Stack Web Developer", "UI/UX Designer", "Data Science Researcher"],
+  roles: [
+    "Full-Stack Web Developer",
+    "UI/UX Designer",
+    "Data Science Researcher",
+  ],
   headline:
     "Top-Rated Freelance Full-Stack Web Developer, UI/UX Designer & Data Science Researcher.",
   location: "Mirpur, Dhaka, Bangladesh",
   hometown: "Brahmanbaria",
   about:
-    "I'm a software engineering undergraduate specializing in Data Science and a Top-Rated Seller on Fiverr, with extensive experience as a full-stack web developer and UI/UX designer. Leading a dedicated development team, I focus on building modern, scalable web applications, crafting clean user interfaces, and conducting applied machine learning research.",
+    "I'm a Software Engineering graduate specializing in Data Science and a Top-Rated Seller on Fiverr, with extensive experience as a full-stack web developer and UI/UX designer. I lead a dedicated development team, building modern, scalable web applications, crafting clean, intuitive user interfaces, and conducting applied machine learning research.",
   email: "riyadhasan787@gmail.com",
   phone: "01627648079",
   phoneIntl: "+8801627648079",
@@ -31,14 +42,15 @@ export const stats = [
   { value: "Top", suffix: "Rated", label: "Seller on Fiverr" },
   { value: 2, suffix: "", label: "ML research projects" },
   { value: 15, suffix: "", label: "Tools & technologies" },
-  { value: 2026, suffix: "", label: "B.Sc. graduation" },
+  { value: 2026, suffix: "", label: "B.Sc. Graduated" },
 ];
 
 export const skills = [
   {
     key: "design",
     title: "UI/UX & No-Code",
-    blurb: "Interfaces that feel obvious — from wireframe to pixel-perfect build.",
+    blurb:
+      "Interfaces that feel obvious — from wireframe to pixel-perfect build.",
     items: ["Figma", "Framer", "Webflow", "WordPress"],
   },
   {
@@ -69,8 +81,20 @@ export const skills = [
 ];
 
 export const marqueeWords = [
-  "Figma", "React", "Next.js", "Tailwind CSS", "Node.js", "Express", "Python",
-  "Django", "FastAPI", "Framer", "Webflow", "WordPress", "XGBoost", "Random Forest",
+  "Figma",
+  "React",
+  "Next.js",
+  "Tailwind CSS",
+  "Node.js",
+  "Express",
+  "Python",
+  "Django",
+  "FastAPI",
+  "Framer",
+  "Webflow",
+  "WordPress",
+  "XGBoost",
+  "Random Forest",
 ];
 
 export const experience = [
@@ -112,7 +136,13 @@ export const research = [
       "Integrating Machine Learning for High-Dimensional Genomic Data Analysis in Personalized Medicine",
     focus:
       "Evaluating feature-selection and classification models on high-dimensional genomic datasets for precision healthcare applications.",
-    tags: ["LASSO", "Random Forest", "SVM-RFE", "XGBoost", "Precision Healthcare"],
+    tags: [
+      "LASSO",
+      "Random Forest",
+      "SVM-RFE",
+      "XGBoost",
+      "Precision Healthcare",
+    ],
   },
   {
     no: "02",
